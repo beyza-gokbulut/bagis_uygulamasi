@@ -1,0 +1,2 @@
+# bagis_uygulamasi
+bagis_web_otomasyonu
